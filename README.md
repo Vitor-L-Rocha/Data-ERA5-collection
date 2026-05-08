@@ -57,14 +57,19 @@ pip install -r requirements.txt
 
 ### 1. Set up your CDS credentials
 
-Open the `cds_keys.py` file and fill in your **UID** and **API key** from your Copernicus profile at [https://cds.climate.copernicus.eu/profile](https://cds.climate.copernicus.eu/profile):
+Open the `cds_keys.py` file and replace the placeholder strings with your actual API key(s) from your Copernicus profile at [https://cds.climate.copernicus.eu/profile](https://cds.climate.copernicus.eu/profile):
 
 ```python
 # cds_keys.py
 
-UID = "your-uid-here"
-API_KEY = "your-api-key-here"
+def GET_ALL_KEYS():
+    return [
+        "your-api-key-here",       # primary key
+        "your-api-key-2-here",     # optional: add more keys for rotation
+    ]
 ```
+
+You can add as many keys as you have. If you only have one, just leave a single entry in the list.
 
 > 🔐 **Keep this file private.** Never commit your credentials to a public repository.
 
