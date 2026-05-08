@@ -1,6 +1,6 @@
-# 🌬️ New-Data-Insertion — ERA5 Wind Data Collection Toolkit
+# 🌬️ ERA5 Data Collection
 
-> A lightweight toolkit for fetching, collecting, and formatting ERA5 reanalysis climate data from the Copernicus Climate Data Store (CDS), designed as a companion to the TenProject offshore wind analysis platform.
+> A  lightweight toolkit for fetching, collecting, and formatting ERA5 reanalysis climate data from the Copernicus Climate Data Store (CDS)
 
 ---
 
@@ -115,7 +115,7 @@ Once the download is complete, run the formatting script by passing the path to 
 python format_era5_data.py "results/your_output_file.nc"
 ```
 
-A **formatted `.csv` file** will be generated in the same `results/` folder, cleaned and ready for analysis or integration with TenProject.
+A **formatted `.csv` file** will be generated in the same `results/` folder, cleaned and ready for analysis.
 
 ---
 
