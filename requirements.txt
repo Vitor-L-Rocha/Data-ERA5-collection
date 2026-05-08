@@ -1,0 +1,10 @@
+cdsapi>=0.7.0
+pandas
+numpy
+xarray
+zarr
+gcsfs
+fsspec
+netCDF4
+cfgrib
+eccodes
